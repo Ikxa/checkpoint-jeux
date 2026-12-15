@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T13:58:40.562321+00:00",
+  "generated_at": "2026-12-15T13:53:12.673225+00:00",
   "offers": [
     {
       "id": "gp-3340",
@@ -14,8 +14,8 @@
       "expiration_label": "Non précisée",
       "region": "Disponibilité en France à confirmer sur la boutique",
       "source": "GamerPower",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "gp-3324",
@@ -30,8 +30,8 @@
       "expiration_label": "Non précisée",
       "region": "Disponibilité en France à confirmer sur la boutique",
       "source": "GamerPower",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "gp-3328",
@@ -46,8 +46,24 @@
       "expiration_label": "Non précisée",
       "region": "Disponibilité en France à confirmer sur la boutique",
       "source": "GamerPower",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
+    },
+    {
+      "id": "gp-3886",
+      "title": "Bunnyhop (Epic Games) Giveaway",
+      "kind": "free",
+      "price": null,
+      "regular": null,
+      "discount": null,
+      "store": "PC, Epic Games Store",
+      "url": "https://www.gamerpower.com/bunnyhop-epic-games-giveaway",
+      "expiration": null,
+      "expiration_label": "2026-12-31 23:59:00 (fuseau non précisé par la source)",
+      "region": "Disponibilité en France à confirmer sur la boutique",
+      "source": "GamerPower",
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "gp-2204",
@@ -62,8 +78,8 @@
       "expiration_label": "Non précisée",
       "region": "Disponibilité en France à confirmer sur la boutique",
       "source": "GamerPower",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "gp-3716",
@@ -78,8 +94,8 @@
       "expiration_label": "Non précisée",
       "region": "Disponibilité en France à confirmer sur la boutique",
       "source": "GamerPower",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "gp-3446",
@@ -94,8 +110,8 @@
       "expiration_label": "Non précisée",
       "region": "Disponibilité en France à confirmer sur la boutique",
       "source": "GamerPower",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "gp-3880",
@@ -110,8 +126,8 @@
       "expiration_label": "2026-12-17 23:59:00 (fuseau non précisé par la source)",
       "region": "Disponibilité en France à confirmer sur la boutique",
       "source": "GamerPower",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "gp-3331",
@@ -126,8 +142,8 @@
       "expiration_label": "Non précisée",
       "region": "Disponibilité en France à confirmer sur la boutique",
       "source": "GamerPower",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "gp-3316",
@@ -142,8 +158,8 @@
       "expiration_label": "Non précisée",
       "region": "Disponibilité en France à confirmer sur la boutique",
       "source": "GamerPower",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "gp-3346",
@@ -158,8 +174,8 @@
       "expiration_label": "Non précisée",
       "region": "Disponibilité en France à confirmer sur la boutique",
       "source": "GamerPower",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "gp-3334",
@@ -174,8 +190,8 @@
       "expiration_label": "Non précisée",
       "region": "Disponibilité en France à confirmer sur la boutique",
       "source": "GamerPower",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "gp-3877",
@@ -190,8 +206,8 @@
       "expiration_label": "2027-01-09 23:59:00 (fuseau non précisé par la source)",
       "region": "Disponibilité en France à confirmer sur la boutique",
       "source": "GamerPower",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "gp-3861",
@@ -206,8 +222,8 @@
       "expiration_label": "2026-12-31 23:59:00 (fuseau non précisé par la source)",
       "region": "Disponibilité en France à confirmer sur la boutique",
       "source": "GamerPower",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "gp-3251",
@@ -222,8 +238,8 @@
       "expiration_label": "Non précisée",
       "region": "Disponibilité en France à confirmer sur la boutique",
       "source": "GamerPower",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "gp-3879",
@@ -238,8 +254,8 @@
       "expiration_label": "2026-12-17 23:59:00 (fuseau non précisé par la source)",
       "region": "Disponibilité en France à confirmer sur la boutique",
       "source": "GamerPower",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "gp-3878",
@@ -254,8 +270,8 @@
       "expiration_label": "2026-12-22 23:59:00 (fuseau non précisé par la source)",
       "region": "Disponibilité en France à confirmer sur la boutique",
       "source": "GamerPower",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "gp-1482",
@@ -270,8 +286,8 @@
       "expiration_label": "2027-01-05 23:59:59 (fuseau non précisé par la source)",
       "region": "Disponibilité en France à confirmer sur la boutique",
       "source": "GamerPower",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "gp-3876",
@@ -286,8 +302,40 @@
       "expiration_label": "2027-01-09 23:59:00 (fuseau non précisé par la source)",
       "region": "Disponibilité en France à confirmer sur la boutique",
       "source": "GamerPower",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
+    },
+    {
+      "id": "cs-339440",
+      "title": "Battlegrounds : The Pirate King",
+      "kind": "sale",
+      "price": "0.98",
+      "regular": "39.98",
+      "discount": 97,
+      "store": "Steam",
+      "url": "https://www.cheapshark.com/redirect?dealID=3hfvxD06DmWLXdsht3QWymayCYD1TvvK31eag4ZKREk%3D",
+      "expiration": null,
+      "expiration_label": "Non communiquée",
+      "region": "Prix USD • tarif et activation en France à confirmer",
+      "source": "CheapShark",
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
+    },
+    {
+      "id": "cs-339435",
+      "title": "The Ritual",
+      "kind": "sale",
+      "price": "0.98",
+      "regular": "39.98",
+      "discount": 97,
+      "store": "Steam",
+      "url": "https://www.cheapshark.com/redirect?dealID=2xQ9z4%2BFpvVHXTF1Vo5J%2FdwCRj%2Bj0895b9J1tYlMUrc%3D",
+      "expiration": null,
+      "expiration_label": "Non communiquée",
+      "region": "Prix USD • tarif et activation en France à confirmer",
+      "source": "CheapShark",
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "cs-167643",
@@ -302,8 +350,8 @@
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "cs-282430",
@@ -318,8 +366,8 @@
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "cs-282429",
@@ -334,8 +382,8 @@
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "cs-147281",
@@ -350,8 +398,8 @@
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "cs-253884",
@@ -366,8 +414,8 @@
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "cs-233546",
@@ -382,8 +430,8 @@
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "cs-233568",
@@ -398,8 +446,8 @@
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "cs-233559",
@@ -414,8 +462,8 @@
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "cs-233560",
@@ -430,8 +478,8 @@
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "cs-233561",
@@ -446,8 +494,8 @@
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "cs-185150",
@@ -462,8 +510,8 @@
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "cs-144473",
@@ -478,8 +526,8 @@
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "cs-279822",
@@ -494,8 +542,8 @@
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "cs-281083",
@@ -510,8 +558,8 @@
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "cs-199102",
@@ -526,8 +574,8 @@
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "cs-222879",
@@ -542,8 +590,8 @@
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "cs-206403",
@@ -558,8 +606,8 @@
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "cs-246968",
@@ -574,8 +622,8 @@
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "cs-159375",
@@ -590,8 +638,8 @@
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "cs-171524",
@@ -606,8 +654,8 @@
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "cs-334315",
@@ -622,8 +670,8 @@
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "cs-309561",
@@ -638,24 +686,8 @@
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
-    },
-    {
-      "id": "cs-332805",
-      "title": "Aswang Detective: The Case of New York",
-      "kind": "sale",
-      "price": "0.74",
-      "regular": "14.99",
-      "discount": 95,
-      "store": "Steam",
-      "url": "https://www.cheapshark.com/redirect?dealID=bnAbWme3CjAb99%2Bhec4FO5emnwKfMiCn0c4UXxY8Hmo%3D",
-      "expiration": null,
-      "expiration_label": "Non communiquée",
-      "region": "Prix USD • tarif et activation en France à confirmer",
-      "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "cs-317812",
@@ -670,8 +702,8 @@
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "cs-232307",
@@ -686,8 +718,8 @@
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "cs-330350",
@@ -702,8 +734,8 @@
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "cs-277602",
@@ -718,8 +750,8 @@
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "cs-219387",
@@ -734,8 +766,24 @@
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
+    },
+    {
+      "id": "cs-218281",
+      "title": "Hunting Simulator 2",
+      "kind": "sale",
+      "price": "0.99",
+      "regular": "19.99",
+      "discount": 95,
+      "store": "Steam",
+      "url": "https://www.cheapshark.com/redirect?dealID=KnP%2FH6IAg5TiWTAQjM3kXR%2Bfg%2BBtXusZN28zyd%2Fo3hI%3D",
+      "expiration": null,
+      "expiration_label": "Non communiquée",
+      "region": "Prix USD • tarif et activation en France à confirmer",
+      "source": "CheapShark",
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "cs-165124",
@@ -750,8 +798,8 @@
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "cs-168985",
@@ -766,24 +814,40 @@
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
-      "id": "cs-341169",
-      "title": "Lasertron",
+      "id": "cs-145743",
+      "title": "iZBOT",
       "kind": "sale",
-      "price": "0.74",
-      "regular": "14.99",
+      "price": "1.08",
+      "regular": "23.98",
       "discount": 95,
       "store": "Steam",
-      "url": "https://www.cheapshark.com/redirect?dealID=EJtUkpW16%2BdAZ5W2Fhj%2BgZ4YztaZIj%2BseC7%2BwOwxKlE%3D",
+      "url": "https://www.cheapshark.com/redirect?dealID=mEffeXlrqOrtRezzkC7w4AxPJPKRd0IdHJJZHqyZfDo%3D",
       "expiration": null,
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
+    },
+    {
+      "id": "cs-241777",
+      "title": "IZBOT 2",
+      "kind": "sale",
+      "price": "1.08",
+      "regular": "23.98",
+      "discount": 95,
+      "store": "Steam",
+      "url": "https://www.cheapshark.com/redirect?dealID=%2BNXiz0A6jnS3%2BPW%2Bme9jE0sNhDQN9ht2i0H1QZITYyI%3D",
+      "expiration": null,
+      "expiration_label": "Non communiquée",
+      "region": "Prix USD • tarif et activation en France à confirmer",
+      "source": "CheapShark",
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "cs-184424",
@@ -798,8 +862,8 @@
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "cs-226113",
@@ -814,8 +878,8 @@
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "cs-205784",
@@ -830,8 +894,8 @@
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "cs-150176",
@@ -846,8 +910,8 @@
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "cs-153168",
@@ -862,8 +926,8 @@
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "cs-197886",
@@ -878,8 +942,8 @@
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "cs-199692",
@@ -894,8 +958,8 @@
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "cs-291281",
@@ -910,8 +974,8 @@
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "cs-273928",
@@ -926,8 +990,8 @@
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "cs-278525",
@@ -942,24 +1006,8 @@
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
-    },
-    {
-      "id": "cs-157801",
-      "title": "Super Switch",
-      "kind": "sale",
-      "price": "0.84",
-      "regular": "16.99",
-      "discount": 95,
-      "store": "Steam",
-      "url": "https://www.cheapshark.com/redirect?dealID=%2Fc35V7i5wri0Q6DVGelbBolgLoueRc3LqAd9Ytkh2zU%3D",
-      "expiration": null,
-      "expiration_label": "Non communiquée",
-      "region": "Prix USD • tarif et activation en France à confirmer",
-      "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "cs-287469",
@@ -974,8 +1022,8 @@
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "cs-219766",
@@ -990,8 +1038,8 @@
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "cs-315523",
@@ -1006,8 +1054,8 @@
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "cs-244891",
@@ -1022,8 +1070,8 @@
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "cs-254342",
@@ -1038,40 +1086,8 @@
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
-    },
-    {
-      "id": "cs-339447",
-      "title": "Upstream Ante",
-      "kind": "sale",
-      "price": "0.74",
-      "regular": "14.99",
-      "discount": 95,
-      "store": "Steam",
-      "url": "https://www.cheapshark.com/redirect?dealID=uwdk15qQggd4k0KF3ZInrK5%2Feq4QH%2FVpgj6u3x0nfzU%3D",
-      "expiration": null,
-      "expiration_label": "Non communiquée",
-      "region": "Prix USD • tarif et activation en France à confirmer",
-      "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
-    },
-    {
-      "id": "cs-332803",
-      "title": "Via Mortis",
-      "kind": "sale",
-      "price": "0.74",
-      "regular": "14.99",
-      "discount": 95,
-      "store": "Steam",
-      "url": "https://www.cheapshark.com/redirect?dealID=wK4EnlIPRU8KIS%2FlRsOY0CxZZm35zqdilAVebYaokt4%3D",
-      "expiration": null,
-      "expiration_label": "Non communiquée",
-      "region": "Prix USD • tarif et activation en France à confirmer",
-      "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     },
     {
       "id": "cs-279712",
@@ -1086,20 +1102,20 @@
       "expiration_label": "Non communiquée",
       "region": "Prix USD • tarif et activation en France à confirmer",
       "source": "CheapShark",
-      "checked_at": "2026-12-14T13:58:39.984042+00:00",
-      "valid_until": "2026-12-15T01:58:39.984042+00:00"
+      "checked_at": "2026-12-15T13:53:11.053122+00:00",
+      "valid_until": "2026-12-16T01:53:11.053122+00:00"
     }
   ],
   "sources": {
     "gamerpower": {
       "ok": true,
-      "count": 18,
-      "checked_at": "2026-12-14T13:58:40.143619+00:00"
+      "count": 19,
+      "checked_at": "2026-12-15T13:53:11.153420+00:00"
     },
     "cheapshark": {
       "ok": true,
       "count": 50,
-      "checked_at": "2026-12-14T13:58:40.562313+00:00"
+      "checked_at": "2026-12-15T13:53:12.673219+00:00"
     }
   }
 }
